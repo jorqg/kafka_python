@@ -1,0 +1,30 @@
+1.ID : ID del cliente
+
+2.Age : Edad del cliente
+
+3.Experience : #años de experiencia
+
+4.Income : Ingreso anual de cliente ($000)
+
+5.ZIP Code : Código ZIP de casa.
+
+6.Family : Número de miembros familiares
+
+7.CCAvg : Promedio de Gasto en Tarjetas de crédito por mes ($000)
+
+8.Education : Nivel de Educación. 1: No graduado; 2: Graduado; 3: Profesional
+
+9.Mortgage : Valor de hipoteca, si existiera. ($000)
+
+10.Personal Loan : Aceptó el cliente el crédito personal ofrecido en la última campaña?
+
+11.Securities Account : El cliente tiene una cuenta con activos financieros con el banco?
+
+12.CD Account : El cliente tiene una cuenta certificada de deposito(CD) con el banco?
+
+13.Online : El cliente usa medios de banca por internet?
+
+14.Credit card : El cliente usa tarjeta de crédito manejada por algún otro banco?
+
+
+5.000 muestras

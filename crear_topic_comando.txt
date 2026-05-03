@@ -1,0 +1,8 @@
+docker compose exec broker kafka-topics --bootstrap-server localhost:9092 --create --topic compras --partitions 1 --replication-factor 1
+
+
+docker compose exec broker kafka-topics --bootstrap-server localhost:9092 --create --topic clientes --partitions 2 --replication-factor 1
+
+# Para detener los contenedores que más consumen
+
+docker compose stop ksqldb-server ksqldb-cli kafka-connect
